@@ -1,0 +1,1 @@
+7 ses dosyası dahildir. Kaynak: kullanıcının yüklediği Mixkit WAV kayıtları. MP3 biçimine dönüştürüldü. index.html ve sounds klasörünü birlikte yayınlayın.
